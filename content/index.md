@@ -1,0 +1,1 @@
+- [📥 Bấm vào đây để tải toàn bộ thư mục gốc (ZIP) về sử dụng trên Obsidian/Logseq](Thuat_Toan_Tong_Quan.zip)
